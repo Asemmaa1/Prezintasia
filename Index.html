@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Чынгыз Айтматов — Биография и Наследие</title>
+    <!-- Подключение Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Подключение шрифтов Google Fonts (Cormorant Garamond для заголовков, Inter для текста) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+   
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Inter"', 'sans-serif'],
+                    },
+                    colors: {
+                        midnight: '#0f172a',
+                        slateDark: '#1e293b',
+                        gold: '#d4af37',
+                        goldLight: '#f3e5ab',
+                        parchment: '#f8fafc',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Базовые стили и сброс прокрутки */
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: #0f172a;
+            color: #f8fafc;
+            font-family: 'Inter', sans-serif;
+            user-select: none;
+        }
+
+        /* Тонкий фоновый градиент и текстура */
+        .bg-heritage {
+            background: radial-gradient(circle at 50% 40%, #1e293b 0%, #0f172a 75%, #090d16 100%);
+        }
+
+        /* Анимация вращения фонового орнамента Түндүк */
+        @keyframes slowRotate {
+            from { transform: translate(-50%, -50%) rotate(0deg); }
+            to { transform: translate(-50%, -50%) rotate(360deg); }
+        }
+
+        .tunduk-watermark {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 85vh;
+            height: 85vh;
+            opacity: 0.04;
+            pointer-events: none;
+            animation: slowRotate 180s linear infinite;
+            z-index: 0;
+        }
+
+        /* Контейнер слайдов и переходы */
+        .slide {
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px) scale(0.98);
+            transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), 
+                        transform 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+                        visibility 0.65s;
+            z-index: 10;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .slide.active {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0) scale(1);
+            z-index: 20;
+        }
+
+        /* Декоративная рамка в стиле Шырдак */
+        .ornament-border {
+            border: 1px solid rgba(212, 175, 55, 0.25);
+            box-shadow: inset 0 0 30px rgba(212, 175, 55, 0.05);
+        }
+
+        /* Стеклянные карточки */
+        .glass-card {
+            background: rgba(30, 41, 59, 0.55);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .glass-card:hover {
+            border-color: rgba(212, 175, 55, 0.5);
+            transform: translateY(-2px);
+        }
+
+        /* Золотой градиентный текст */
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #f3e5ab 0%, #d4af37 50%, #aa8220 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Кастомный скроллбар для маленьких экранов внутри карточек при необходимости */
+        .custom-scroll::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scroll::-webkit-scrollbar-track {
+            background: rgba(15, 23, 42, 0.3);
+        }
+        .custom-scroll::-webkit-scrollbar-thumb {
+            background: rgba(212, 175, 55, 0.4);
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-heritage relative flex flex-col justify-between">
+
+    <!-- Фоновый водяной знак: Кыргызский Түндүк (SVG) -->
+    <svg class="tunduk-watermark" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="200" cy="200" r="190" stroke="#d4af37" stroke-width="6"/>
+        <circle cx="200" cy="200" r="172" stroke="#d4af37" stroke-width="2" stroke-dasharray="8 8"/>
+        <circle cx="200" cy="200" r="130" stroke="#d4af37" stroke-width="4"/>
+        <!-- Перекрестия чамгарак -->
+        <path d="M90 130 Q200 180 310 130" stroke="#d4af37" stroke-width="4" fill="none"/>
+        <path d="M80 175 Q200 215 320 175" stroke="#d4af37" stroke-width="4" fill="none"/>
+        <path d="M80 225 Q200 185 320 225" stroke="#d4af37" stroke-width="4" fill="none"/>
+        <path d="M90 270 Q200 220 310 270" stroke="#d4af37" stroke-width="4" fill="none"/>
+        
+        <path d="M130 90 Q180 200 130 310" stroke="#d4af37" stroke-width="4" fill="none"/>
+        <path d="M175 80 Q215 200 175 320" stroke="#d4af37" stroke-width="4" fill="none"/>
+        <path d="M225 80 Q185 200 225 320" stroke="#d4af37" stroke-width="4" fill="none"/>
+        <path d="M270 90 Q220 200 270 310" stroke="#d4af37" stroke-width="4" fill="none"/>
+    </svg>
+
+    <!-- Верхняя декоративная лента с кыргызским орнаментом (Кочкор мүйүз) -->
+    <header class="w-full px-6 py-3 flex items-center justify-between z-30 border-b border-gold/15 bg-midnight/40 backdrop-blur-sm">
+        <div class="flex items-center space-x-3">
+            <!-- Мини-иконка Түндүк -->
+            <svg class="w-6 h-6 text-gold" viewBox="0 0 100 100" fill="none">
+                <circle cx="50" cy="50" r="44" stroke="currentColor" stroke-width="5"/>
+                <circle cx="50" cy="50" r="30" stroke="currentColor" stroke-width="3"/>
+                <path d="M25 38 Q50 48 75 38 M25 62 Q50 52 75 62 M38 25 Q48 50 38 75 M62 25 Q52 50 62 75" stroke="currentColor" stroke-width="3"/>
+            </svg>
+            <span class="font-serif tracking-widest uppercase text-xs sm:text-sm text-goldLight/90 font-semibold">
+                Чынгыз Айтматов • Литературное Наследие
+            </span>
+        </div>
+
+        <div class="flex items-center space-x-4">
+            <!-- Счетчик слайдов -->
+            <span id="slide-counter" class="font-serif text-sm sm:text-base text-gold font-semibold tracking-wider">
+                1 / 5
+            </span>
+            <!-- Кнопка полноэкранного режима -->
+            <button id="fullscreen-btn" title="Полноэкранный режим" class="p-2 rounded-lg border border-gold/30 text-goldLight hover:bg-gold/20 hover:border-gold transition-colors">
+                <svg id="fs-icon-expand" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/>
+                </svg>
+                <svg id="fs-icon-compress" class="w-4 h-4 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 9V4H4m0 0l5 5M15 9h5V4m0 0l-5 5M9 15v5H4m0 0l5-5m6 5h5v-5m0 0l-5 5"/>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Основная область презентации -->
+    <main id="slides-container" class="relative flex-1 w-full max-w-6xl mx-auto px-4 sm:px-8 overflow-hidden">
+
+        <!-- ========================================== -->
+        <!-- СЛАЙД 1: ТИТУЛЬНЫЙ СЛАЙД                   -->
+        <!-- ========================================== -->
+        <section class="slide active px-4 sm:px-8" data-index="0">
+            <div class="ornament-border rounded-2xl p-6 sm:p-12 bg-slateDark/30 backdrop-blur-md relative overflow-hidden text-center flex flex-col items-center justify-center max-h-[78vh]">
+                
+                <!-- Декоративные угловые элементы -->
+                <div class="absolute top-3 left-3 w-8 h-8 border-t-2 border-l-2 border-gold/60 rounded-tl-lg"></div>
+                <div class="absolute top-3 right-3 w-8 h-8 border-t-2 border-r-2 border-gold/60 rounded-tr-lg"></div>
+                <div class="absolute bottom-3 left-3 w-8 h-8 border-b-2 border-l-2 border-gold/60 rounded-bl-lg"></div>
+                <div class="absolute bottom-3 right-3 w-8 h-8 border-b-2 border-r-2 border-gold/60 rounded-br-lg"></div>
+
+                <!-- Авторская литературная эмблема (Горы Ала-Тоо, перо и книга) -->
+                <div class="mb-4 sm:mb-6">
+                    <svg class="w-20 h-20 sm:w-24 sm:h-24 mx-auto drop-shadow-[0_0_15px_rgba(212,175,55,0.3)]" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="60" cy="60" r="56" stroke="#d4af37" stroke-width="1.5" stroke-dasharray="4 4"/>
+                        <circle cx="60" cy="60" r="50" stroke="#d4af37" stroke-width="1"/>
+                        <!-- Горы -->
+                        <path d="M22 72 L45 42 L62 63 L76 46 L98 72 Z" fill="rgba(212, 175, 55, 0.15)" stroke="#d4af37" stroke-width="2" stroke-linejoin="round"/>
+                        <path d="M45 42 L51 50 L45 53 L39 50 Z" fill="#f3e5ab"/>
+                        <path d="M76 46 L81 53 L76 55 L71 53 Z" fill="#f3e5ab"/>
+                        <!-- Раскрытая книга у подножия -->
+                        <path d="M30 82 Q45 77 60 84 Q75 77 90 82 L88 92 Q74 87 60 93 Q46 87 32 92 Z" fill="#1e293b" stroke="#f3e5ab" stroke-width="1.8"/>
+                        <!-- Золотое перо -->
+                        <path d="M60 83 C65 65, 82 40, 92 26 C78 32, 62 52, 60 83 Z" fill="#d4af37"/>
+                    </svg>
+                </div>
+
+                <span class="inline-block px-4 py-1 rounded-full border border-gold/40 bg-gold/10 text-goldLight text-xs sm:text-sm tracking-widest uppercase mb-3">
+                    1928 — 2008
+                </span>
+
+                <h1 class="font-serif text-3xl sm:text-5xl md:text-6xl font-bold text-gold-gradient tracking-tight leading-tight mb-3 sm:mb-4">
+                    Чынгыз Торекулович Айтматов
+                </h1>
+
+                <p class="text-slate-300 text-sm sm:text-lg md:text-xl max-w-2xl font-light leading-relaxed mb-6 sm:mb-8">
+                    Великий гуманист, классик мировой литературы и голос кыргызской земли
+                </p>
+
+                <!-- Разделитель с орнаментом -->
+                <div class="w-48 h-px bg-gradient-to-r from-transparent via-gold to-transparent mb-6"></div>
+
+                <!-- Знаменитая цитата -->
+                <blockquote class="max-w-xl mx-auto">
+                    <p class="font-serif italic text-lg sm:text-2xl text-goldLight leading-snug">
+                        «Самое трудное для человека — быть каждый день человеком»
+                    </p>
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- СЛАЙД 2: ДЕТСТВО И КОРНИ                   -->
+        <!-- ========================================== -->
+        <section class="slide px-4 sm:px-8" data-index="1">
+            <div class="flex flex-col justify-center max-h-[78vh]">
+                <div class="mb-4 sm:mb-6 border-l-4 border-gold pl-4">
+                    <span class="text-gold text-xs sm:text-sm uppercase tracking-widest font-semibold">Глава I • 1928–1948</span>
+                    <h2 class="font-serif text-2xl sm:text-4xl md:text-5xl font-bold text-parchment mt-1">
+                        Детство и корни: Испытание эпохой
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-4 sm:gap-6 items-stretch overflow-y-auto custom-scroll pr-1">
+                    <!-- Левая колонка: Ключевые вехи -->
+                    <div class="md:col-span-7 flex flex-col justify-between space-y-3 sm:space-y-4">
+                        <div class="glass-card rounded-xl p-4 sm:p-5">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <span class="w-8 h-8 rounded-lg bg-gold/20 border border-gold/40 flex items-center justify-center text-gold font-serif font-bold">1</span>
+                                <h3 class="font-serif text-xl sm:text-2xl font-semibold text-goldLight">Аил Шекер и семья</h3>
+                            </div>
+                            <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                                Родился <strong>12 декабря 1928 года</strong> в живописном селе Шекер Таласской области. Любовь к народному эпосу, сказкам и родной природе привила ему бабушка <strong>Айымкан</strong>, ставшая первым проводником в мир слова.
+                            </p>
+                        </div>
+
+                        <div class="glass-card rounded-xl p-4 sm:p-5">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <span class="w-8 h-8 rounded-lg bg-gold/20 border border-gold/40 flex items-center justify-center text-gold font-serif font-bold">2</span>
+                                <h3 class="font-serif text-xl sm:text-2xl font-semibold text-goldLight">Трагедия 1937 года</h3>
+                            </div>
+                            <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                                Отец, выдающийся государственный деятель <strong>Торекул Айтматов</strong>, был репрессирован и расстрелян в 1937 году. Мать, <strong>Нагима Хамзиевна</strong>, проявила невероятное мужество, сохранив семью и воспитав в детях тягу к знаниям.
+                            </p>
+                        </div>
+
+                        <div class="glass-card rounded-xl p-4 sm:p-5">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <span class="w-8 h-8 rounded-lg bg-gold/20 border border-gold/40 flex items-center justify-center text-gold font-serif font-bold">3</span>
+                                <h3 class="font-serif text-xl sm:text-2xl font-semibold text-goldLight">Ранняя взрослость в годы войны</h3>
+                            </div>
+                            <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                                В <strong>14 лет</strong>, когда все мужчины ушли на фронт Великой Отечественной войны, юный Чынгыз стал секретарём сельсовета. Ему приходилось решать сложнейшие житейские вопросы аила и разносить «похоронки», что навсегда закалило его душу.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Правая колонка: Художественная иллюстрация и акцент -->
+                    <div class="md:col-span-5 glass-card rounded-xl p-5 sm:p-6 flex flex-col justify-between items-center text-center bg-gradient-to-b from-slateDark/60 to-midnight/80">
+                        <svg class="w-28 h-28 sm:w-36 sm:h-36 my-2" viewBox="0 0 160 160" fill="none">
+                            <!-- Стилизованные горы Таласа и кочующие облака -->
+                            <circle cx="80" cy="80" r="72" stroke="#d4af37" stroke-width="1" stroke-opacity="0.4"/>
+                            <path d="M15 110 L50 55 L75 88 L105 45 L145 110 Z" fill="rgba(212,175,55,0.12)" stroke="#d4af37" stroke-width="2"/>
+                            <!-- Солнце -->
+                            <circle cx="115" cy="40" r="10" fill="#d4af37" fill-opacity="0.8"/>
+                            <!-- Юрта (символ очага) -->
+                            <path d="M58 110 C58 94, 102 94, 102 110 Z" fill="#1e293b" stroke="#f3e5ab" stroke-width="2"/>
+                            <path d="M72 96 Q80 91 88 96" stroke="#d4af37" stroke-width="2"/>
+                            <line x1="80" y1="110" x2="80" y2="101" stroke="#f3e5ab" stroke-width="2"/>
+                        </svg>
+
+                        <div>
+                            <div class="text-gold font-serif text-3xl sm:text-4xl font-bold mb-1">14 лет</div>
+                            <p class="text-xs uppercase tracking-widest text-slate-400 mb-3">Секретарь аильного совета</p>
+                            <p class="font-serif italic text-sm sm:text-base text-goldLight/90 border-t border-gold/20 pt-3">
+                                «Война обожгла моё детство и сделала меня свидетелем великого терпения и нравственной высоты простых людей».
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- СЛАЙД 3: ПУТЬ В ЛИТЕРАТУРУ И МИРОВАЯ СЛАВА -->
+        <!-- ========================================== -->
+        <section class="slide px-4 sm:px-8" data-index="2">
+            <div class="flex flex-col justify-center max-h-[78vh]">
+                <div class="mb-4 sm:mb-6 border-l-4 border-gold pl-4">
+                    <span class="text-gold text-xs sm:text-sm uppercase tracking-widest font-semibold">Глава II • 1950-е – 1960-е</span>
+                    <h2 class="font-serif text-2xl sm:text-4xl md:text-5xl font-bold text-parchment mt-1">
+                        Путь в литературу и мировая слава
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 overflow-y-auto custom-scroll pr-1">
+                    <!-- Образование и триумф «Джамили» -->
+                    <div class="flex flex-col space-y-4">
+                        <div class="glass-card rounded-xl p-4 sm:p-5">
+                            <h3 class="font-serif text-xl sm:text-2xl font-semibold text-goldLight mb-2">
+                                От зоотехника до мастера слова
+                            </h3>
+                            <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                                Окончив зооветеринарный институт во Фрунзе (1953), Айтматов работал зоотехником, но страсть к литературе привела его на <strong>Высшие литературные курсы в Москве</strong> (1956–1958), где сформировался его уникальный стиль.
+                            </p>
+                        </div>
+
+                        <div class="glass-card rounded-xl p-5 border-gold/50 bg-gradient-to-br from-gold/15 to-slateDark/60 flex-1 flex flex-col justify-center">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="px-3 py-0.5 rounded bg-gold text-midnight text-xs font-bold uppercase">1958 год</span>
+                                <span class="text-goldLight text-xs font-serif italic">Мировое признание</span>
+                            </div>
+                            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-goldLight mb-2">
+                                Повесть «Джамиля»
+                            </h3>
+                            <p class="text-slate-200 text-xs sm:text-sm leading-relaxed mb-3">
+                                История смелой любви, бросившей вызов вековым предрассудкам, мгновенно покорила читателей. Французский классик <strong>Луи Арагон</strong> перевёл повесть на французский язык и назвал её:
+                            </p>
+                            <p class="font-serif italic text-base sm:text-lg text-gold font-semibold">
+                                «Самой прекрасной историей любви в мире»
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Знаковые ранние произведения -->
+                    <div class="glass-card rounded-xl p-4 sm:p-6 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-serif text-xl sm:text-2xl font-semibold text-goldLight mb-3 border-b border-gold/20 pb-2">
+                                Золотой фонд ранней прозы
+                            </h3>
+                            <ul class="space-y-3">
+                                <li class="flex items-start space-x-3">
+                                    <span class="text-gold mt-1">✦</span>
+                                    <div>
+                                        <h4 class="font-semibold text-parchment text-sm sm:text-base">«Тополёк мой в красной косынке» (1961)</h4>
+                                        <p class="text-slate-400 text-xs">Пронзительная исповедь о верности, гордости и цене жизненных ошибок на перевалах Тянь-Шаня.</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <span class="text-gold mt-1">✦</span>
+                                    <div>
+                                        <h4 class="font-semibold text-parchment text-sm sm:text-base">«Первый учитель» (1962)</h4>
+                                        <p class="text-slate-400 text-xs">Гимн подвижничеству учителя Дюйшена, открывшего детям горного аила окно в большой мир знаний.</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <span class="text-gold mt-1">✦</span>
+                                    <div>
+                                        <h4 class="font-semibold text-parchment text-sm sm:text-base">«Материнское поле» (1963)</h4>
+                                        <p class="text-slate-400 text-xs">Диалог матери Толгонай с Землёй-кормилицей о судьбах, унесённых войной, и несокрушимой силе материнства.</p>
+                                    </div>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <span class="text-gold mt-1">✦</span>
+                                    <div>
+                                        <h4 class="font-semibold text-parchment text-sm sm:text-base">«Прощай, Гульсары!» (1966)</h4>
+                                        <p class="text-slate-400 text-xs">Трагическая и поэтичная параллель судьбы честного труженика Танабая и его верного иноходца.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- СЛАЙД 4: ФИЛОСОФИЯ И ГЛАВНЫЕ ПРОИЗВЕДЕНИЯ  -->
+        <!-- ========================================== -->
+        <section class="slide px-4 sm:px-8" data-index="3">
+            <div class="flex flex-col justify-center max-h-[78vh]">
+                <div class="mb-4 sm:mb-6 border-l-4 border-gold pl-4">
+                    <span class="text-gold text-xs sm:text-sm uppercase tracking-widest font-semibold">Глава III • 1970-е – 1990-е</span>
+                    <h2 class="font-serif text-2xl sm:text-4xl md:text-5xl font-bold text-parchment mt-1">
+                        Философия, миф и планетарное мышление
+                    </h2>
+                </div>
+
+                <p class="text-slate-300 text-xs sm:text-sm md:text-base mb-4 sm:mb-6 max-w-4xl">
+                    В зрелом творчестве Айтматов органично сплетает древние легенды, экологию души и острые глобальные проблемы современности, напоминая об ответственности каждого человека перед Вселенной.
+                </p>
+
+                <!-- Сетка из 4 шедевров -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-5 overflow-y-auto custom-scroll pr-1">
+                    <!-- Белый пароход -->
+                    <div class="glass-card rounded-xl p-4 sm:p-5 relative overflow-hidden">
+                        <div class="flex justify-between items-center mb-1.5">
+                            <h3 class="font-serif text-xl sm:text-2xl font-bold text-goldLight">«Белый пароход»</h3>
+                            <span class="text-xs font-mono text-gold border border-gold/30 px-2 py-0.5 rounded">1970</span>
+                        </div>
+                        <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                            Притча о чистой детской душе и предательстве природы. Легенда о <strong>Рогатой Матери-Оленихе</strong> звучит как предупреждение человечеству, забывшему свои истоки.
+                        </p>
+                    </div>
+
+                    <!-- И дольше века длится день -->
+                    <div class="glass-card rounded-xl p-4 sm:p-5 relative overflow-hidden border-gold/40">
+                        <div class="flex justify-between items-center mb-1.5">
+                            <h3 class="font-serif text-xl sm:text-2xl font-bold text-goldLight">«И дольше века длится день»</h3>
+                            <span class="text-xs font-mono text-gold border border-gold/30 px-2 py-0.5 rounded">1980</span>
+                        </div>
+                        <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                            Первый роман писателя, подаривший миру философское понятие <strong>«манкурт»</strong> — человека, лишённого исторической памяти и корней. Переплетение судьбы железнодорожника Едигея и космоса.
+                        </p>
+                    </div>
+
+                    <!-- Плаха -->
+                    <div class="glass-card rounded-xl p-4 sm:p-5 relative overflow-hidden">
+                        <div class="flex justify-between items-center mb-1.5">
+                            <h3 class="font-serif text-xl sm:text-2xl font-bold text-goldLight">«Плаха»</h3>
+                            <span class="text-xs font-mono text-gold border border-gold/30 px-2 py-0.5 rounded">1986</span>
+                        </div>
+                        <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                            Роман-набат о нравственном выборе, разрушении природы в Моюнкумской саванне и трагедии волчьей пары Акбары и Ташчайнара, отражающей жестокость мира людей.
+                        </p>
+                    </div>
+
+                    <!-- Тавро Кассандры -->
+                    <div class="glass-card rounded-xl p-4 sm:p-5 relative overflow-hidden">
+                        <div class="flex justify-between items-center mb-1.5">
+                            <h3 class="font-serif text-xl sm:text-2xl font-bold text-goldLight">«Тавро Кассандры»</h3>
+                            <span class="text-xs font-mono text-gold border border-gold/30 px-2 py-0.5 rounded">1994</span>
+                        </div>
+                        <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                            Фантастико-философский роман-предупреждение о будущем цивилизации, духовном кризисе, генетических экспериментах и ответственности за судьбу будущих поколений.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- СЛАЙД 5: ДИПЛОМАТИЯ И ВЕЧНОЕ НАСЛЕДИЕ      -->
+        <!-- ========================================== -->
+        <section class="slide px-4 sm:px-8" data-index="4">
+            <div class="flex flex-col justify-center max-h-[78vh]">
+                <div class="mb-4 sm:mb-6 border-l-4 border-gold pl-4">
+                    <span class="text-gold text-xs sm:text-sm uppercase tracking-widest font-semibold">Глава IV • Мировое признание</span>
+                    <h2 class="font-serif text-2xl sm:text-4xl md:text-5xl font-bold text-parchment mt-1">
+                        Дипломатия и вечное наследие
+                    </h2>
+                </div>
+
+                <!-- Статистические карточки -->
+                <div class="grid grid-cols-3 gap-3 sm:gap-5 mb-4 sm:mb-6">
+                    <div class="glass-card rounded-xl p-3 sm:p-5 text-center">
+                        <div class="font-serif text-2xl sm:text-4xl md:text-5xl font-bold text-gold-gradient">170+</div>
+                        <div class="text-slate-300 text-xs sm:text-sm mt-1">языков мира, на которые переведены книги</div>
+                    </div>
+                    <div class="glass-card rounded-xl p-3 sm:p-5 text-center">
+                        <div class="font-serif text-2xl sm:text-4xl md:text-5xl font-bold text-gold-gradient">1986</div>
+                        <div class="text-slate-300 text-xs sm:text-sm mt-1">основание легендарного Иссык-Кульского форума</div>
+                    </div>
+                    <div class="glass-card rounded-xl p-3 sm:p-5 text-center">
+                        <div class="font-serif text-2xl sm:text-4xl md:text-5xl font-bold text-gold-gradient">18 лет</div>
+                        <div class="text-slate-300 text-xs sm:text-sm mt-1">на высокой дипломатической службе в Европе</div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 overflow-y-auto custom-scroll pr-1">
+                    <div class="glass-card rounded-xl p-4 sm:p-5">
+                        <h3 class="font-serif text-xl sm:text-2xl font-semibold text-goldLight mb-2">
+                            Иссык-Кульский форум
+                        </h3>
+                        <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                            В октябре 1986 года по инициативе Айтматова на берегу жемчужины Кыргызстана — озера Иссык-Куль — собрались выдающиеся мыслители планеты (Артур Миллер, Питер Устинов, Элвин Тоффлер и др.) для поиска путей выживания человечества и нового планетарного мышления.
+                        </p>
+                    </div>
+
+                    <div class="glass-card rounded-xl p-4 sm:p-5">
+                        <h3 class="font-serif text-xl sm:text-2xl font-semibold text-goldLight mb-2">
+                            Посол культуры и мира
+                        </h3>
+                        <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                            С 1990 по 2008 год Чынгыз Айтматов представлял страну в качестве Чрезвычайного и Полномочного Посла СССР, а затем независимого Кыргызстана в Люксембурге, Бельгии, Нидерландах, Франции, а также при Европейском Союзе, НАТО и ЮНЕСКО.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Финальный аккорд / Эпилог -->
+                <div class="mt-4 sm:mt-6 p-4 sm:p-5 rounded-xl border border-gold/40 bg-gradient-to-r from-midnight/80 via-gold/10 to-midnight/80 text-center">
+                    <p class="font-serif italic text-base sm:text-xl text-goldLight">
+                        «Пока стоит Ала-Тоо, пока синеет Иссык-Куль — живым и бессмертным останется слово Чынгыза Айтматова, объединяющее сердца людей всей Земли».
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Нижняя панель навигации -->
+    <footer class="w-full px-6 py-4 flex items-center justify-between z-30 border-t border-gold/15 bg-midnight/60 backdrop-blur-md">
+        <!-- Кнопка Назад -->
+        <button id="prev-btn" class="flex items-center space-x-2 px-4 py-2 rounded-xl border border-gold/30 text-goldLight hover:bg-gold/20 hover:border-gold disabled:opacity-30 disabled:pointer-events-none transition-all text-sm">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+            </svg>
+            <span class="hidden sm:inline font-medium">Назад</span>
+        </button>
+
+        <!-- Индикаторы слайдов (точки) -->
+        <div id="dots-container" class="flex items-center space-x-3">
+            <button class="dot w-8 h-2.5 rounded-full bg-gold transition-all duration-300" data-slide="0" aria-label="Слайд 1"></button>
+            <button class="dot w-2.5 h-2.5 rounded-full bg-slate-600 hover:bg-gold/60 transition-all duration-300" data-slide="1" aria-label="Слайд 2"></button>
+            <button class="dot w-2.5 h-2.5 rounded-full bg-slate-600 hover:bg-gold/60 transition-all duration-300" data-slide="2" aria-label="Слайд 3"></button>
+            <button class="dot w-2.5 h-2.5 rounded-full bg-slate-600 hover:bg-gold/60 transition-all duration-300" data-slide="3" aria-label="Слайд 4"></button>
+            <button class="dot w-2.5 h-2.5 rounded-full bg-slate-600 hover:bg-gold/60 transition-all duration-300" data-slide="4" aria-label="Слайд 5"></button>
+        </div>
+
+        <!-- Кнопка Вперёд -->
+        <button id="next-btn" class="flex items-center space-x-2 px-4 py-2 rounded-xl border border-gold/40 bg-gold/15 text-goldLight hover:bg-gold hover:text-midnight disabled:opacity-30 disabled:pointer-events-none transition-all text-sm font-medium">
+            <span class="hidden sm:inline">Далее</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+            </svg>
+        </button>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const slides = document.querySelectorAll('.slide');
+            const dots = document.querySelectorAll('.dot');
+            const prevBtn = document.getElementById('prev-btn');
+            const nextBtn = document.getElementById('next-btn');
+            const counter = document.getElementById('slide-counter');
+            const fullscreenBtn = document.getElementById('fullscreen-btn');
+            const fsExpand = document.getElementById('fs-icon-expand');
+            const fsCompress = document.getElementById('fs-icon-compress');
+
+            let currentSlide = 0;
+            const totalSlides = slides.length;
+
+            // Функция обновления активного слайда и элементов интерфейса
+            function updateSlide(index) {
+                if (index < 0) index = 0;
+                if (index >= totalSlides) index = totalSlides - 1;
+                currentSlide = index;
+
+                // Обновление классов слайдов
+                slides.forEach((slide, i) => {
+                    if (i === currentSlide) {
+                        slide.classList.add('active');
+                    } else {
+                        slide.classList.remove('active');
+                    }
+                });
+
+                // Обновление точек навигации
+                dots.forEach((dot, i) => {
+                    if (i === currentSlide) {
+                        dot.classList.remove('w-2.5', 'bg-slate-600');
+                        dot.classList.add('w-8', 'bg-gold');
+                    } else {
+                        dot.classList.remove('w-8', 'bg-gold');
+                        dot.classList.add('w-2.5', 'bg-slate-600');
+                    }
+                });
+
+                // Обновление счетчика
+                counter.textContent = `${currentSlide + 1} / ${totalSlides}`;
+
+                // Состояние кнопок Назад / Далее
+                prevBtn.disabled = currentSlide === 0;
+                nextBtn.disabled = currentSlide === totalSlides - 1;
+            }
+
+            // Обработчики кнопок
+            prevBtn.addEventListener('click', () => updateSlide(currentSlide - 1));
+            nextBtn.addEventListener('click', () => updateSlide(currentSlide + 1));
+
+            // Клик по точкам
+            dots.forEach(dot => {
+                dot.addEventListener('click', () => {
+                    const target = parseInt(dot.getAttribute('data-slide'), 10);
+                    updateSlide(target);
+                });
+            });
+
+            // Навигация с клавиатуры (Стрелки влево/вправо и Пробел)
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowRight' || e.key === ' ') {
+                    e.preventDefault();
+                    if (currentSlide < totalSlides - 1) updateSlide(currentSlide + 1);
+                } else if (e.key === 'ArrowLeft') {
+                    e.preventDefault();
+                    if (currentSlide > 0) updateSlide(currentSlide - 1);
+                }
+            });
+
+            // Поддержка свайпов на сенсорных экранах
+            let touchStartX = 0;
+            let touchEndX = 0;
+            const container = document.getElementById('slides-container');
+
+            container.addEventListener('touchstart', (e) => {
+                touchStartX = e.changedTouches[0].screenX;
+            }, { passive: true });
+
+            container.addEventListener('touchend', (e) => {
+                touchEndX = e.changedTouches[0].screenX;
+                handleSwipe();
+            }, { passive: true });
+
+            function handleSwipe() {
+                const swipeThreshold = 50;
+                if (touchStartX - touchEndX > swipeThreshold) {
+                    // Свайп влево -> следующий слайд
+                    if (currentSlide < totalSlides - 1) updateSlide(currentSlide + 1);
+                } else if (touchEndX - touchStartX > swipeThreshold) {
+                    // Свайп вправо -> предыдущий слайд
+                    if (currentSlide > 0) updateSlide(currentSlide - 1);
+                }
+            }
+
+            // Полноэкранный режим
+            fullscreenBtn.addEventListener('click', () => {
+                if (!document.fullscreenElement) {
+                    document.documentElement.requestFullscreen().catch(() => {});
+                } else {
+                    if (document.exitFullscreen) {
+                        document.exitFullscreen();
+                    }
+                }
+            });
+
+            document.addEventListener('fullscreenchange', () => {
+                if (document.fullscreenElement) {
+                    fsExpand.classList.add('hidden');
+                    fsCompress.classList.remove('hidden');
+                } else {
+                    fsExpand.classList.remove('hidden');
+                    fsCompress.classList.add('hidden');
+                }
+            });
+
+            // Инициализация первого слайда
+            updateSlide(0);
+        });
+    </script>
+</body>
+</html>
